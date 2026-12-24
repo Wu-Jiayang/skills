@@ -68,7 +68,7 @@ unexpected answers instead of mechanically finishing a checklist.
   explanations and wait for answers before continuing. Use the same fallback
   for final confirmation.
 
-## Facts, summaries, and completion
+## Facts and completion
 
 Finding facts is your job, not the user's. Investigate filesystem, code, tools,
 or documentation yourself. When independent research benefits from delegation,
@@ -76,9 +76,7 @@ dispatch a sub-agent with a concrete fact-finding task. Research in progress is
 an unsettled prerequisite: ask only questions that do not depend on its result.
 Decisions belong to the user; do not silently settle them yourself.
 
-Use ordinary text for brief acknowledgements and periodic summaries of settled
-decisions, unverified assumptions, risks, and remaining branches. Summaries
-must not replace questions through the selected tool or text fallback.
+Use ordinary text for brief acknowledgements.
 
 Stop when no open branch or unverified assumption needs another decision, or
 the user asks to stop. Present a concise shared understanding, then use the
